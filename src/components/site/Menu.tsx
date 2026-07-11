@@ -8,25 +8,25 @@ const dishes = [
     img: biryani,
     name: "Royal Mutton Biryani",
     tag: "Signature Desi",
-    price: "Rs. 1,200",
+    // price: "Rs. 1,200",
   },
   {
     img: tikka,
     name: "Charcoal Chicken Tikka",
     tag: "BBQ Counter",
-    price: "Rs. 850",
+    // price: "Rs. 850",
   },
   {
     img: steak,
     name: "Herb-Crusted Beef Steak",
     tag: "Continental",
-    price: "Rs. 2,400",
+    // price: "Rs. 2,400",
   },
   {
     img: dessert,
     name: "Golden Dessert Tower",
     tag: "Sweet Finale",
-    price: "Rs. 950",
+    // price: "Rs. 950",
   },
 ];
 
@@ -93,7 +93,7 @@ function Menu() {
                   </span>
 
                   <span className="text-xs text-gray-400">
-                    per plate
+                    {/* per plate */}
                   </span>
                 </div>
               </div>
