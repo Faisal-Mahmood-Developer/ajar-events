@@ -118,9 +118,9 @@ function Footer() {
 
           {/* CONTACT INFO */}
           <p className="mt-6 text-xs text-gray-500 leading-relaxed">
-            hello@ajarevents.com <br />
-            +92 321 4214071 <br />
-            +92 321 4936177
+            ajarevents.321@gmail.com <br />
+         
+            +92 326 8999966
           </p>
 
           {/* EXTRA LINKTREE STYLE TEXT */}
